@@ -1,0 +1,11 @@
+services:
+  frontend:
+    platform: linux/amd64
+    image: softvence/smckearin-frontend:latest
+    container_name: smckearin-frontend
+    environment:
+      - VITE_BASE_URL=https://rescuetransit.ai
+      - VITE_API_ENDPOINT=https://api.rescuetransit.ai
+    ports:
+      - "4173:4173"
+    restart: always
